@@ -1,0 +1,1 @@
+{"files": ["customers.csv", "orders.json", "products.xml", "shipments.csv", "support_notes.txt"], "goal": "Show revenue by category and city for the executive team, and tell me which relationships between the files I should trust.", "synthetic": true}
