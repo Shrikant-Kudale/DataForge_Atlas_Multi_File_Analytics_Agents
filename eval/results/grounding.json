@@ -1,0 +1,8 @@
+{
+ "narratives": 10,
+ "false_positive_narratives": 0,
+ "single_number_corruptions": 140,
+ "caught": 140,
+ "detection_rate": 1.0,
+ "note": "Template narratives only; the LLM path was not measured (no provider access in the build environment)."
+}
