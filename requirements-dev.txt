@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==9.2.0
+matplotlib==3.11.2
+numpy==2.5.4
+pyflakes==4.1.0
