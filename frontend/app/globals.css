@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #FFF8EE; color: #1B2A41; }
+body { font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.55; }
+::selection { background: #0FA3A3; color: #fff; }
+:focus-visible { outline: 3px solid #FFB627; outline-offset: 2px; }
+
+@layer components {
+  .card { @apply bg-paper border-2 border-line rounded-card shadow-soft; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal px-6 py-3 text-base font-bold text-white shadow-soft transition hover:-translate-y-0.5 hover:shadow-pop active:translate-y-0 disabled:pointer-events-none disabled:opacity-50; }
+  .btn-sun { @apply inline-flex items-center justify-center gap-2 rounded-full bg-sun px-6 py-3 text-base font-bold text-navy shadow-soft transition hover:-translate-y-0.5 hover:shadow-pop active:translate-y-0 disabled:pointer-events-none disabled:opacity-50; }
+  .btn-soft { @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-navy/15 bg-paper px-5 py-2.5 text-sm font-bold text-navy transition hover:border-navy/40 hover:bg-cream active:translate-y-px disabled:pointer-events-none disabled:opacity-50; }
+  .h1 { @apply text-3xl font-extrabold tracking-tight text-navy md:text-4xl; }
+  .h2 { @apply text-xl font-extrabold text-navy; }
+  .muted { @apply text-mute; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  .card { break-inside: avoid; box-shadow: none; }
+}
