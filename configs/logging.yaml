@@ -1,0 +1,3 @@
+# Structured logging: one JSON object per line, with a correlation id on every record.
+level: INFO
+fields: [ts, level, logger, message, correlation_id]
