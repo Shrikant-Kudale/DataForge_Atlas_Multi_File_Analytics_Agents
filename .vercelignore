@@ -1,0 +1,23 @@
+# Only the static app (frontend/) and the two Node functions (api/llm.js, api/diagnostics.js) are deployed.
+# The Python engine, its API and everything else stay out, so Vercel never tries to build Python.
+api/*.py
+api/_routers
+src
+configs
+requirements.txt
+requirements-dev.txt
+pyproject.toml
+dev.py
+Makefile
+tests
+eval
+docs
+data
+scripts
+deploy
+pipelines
+.github
+frontend/node_modules
+frontend/.next
+frontend/out
+*.zip
