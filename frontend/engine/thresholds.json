@@ -1,0 +1,55 @@
+{
+ "scoring": {
+  "w_name": 0.25,
+  "w_overlap": 0.5,
+  "w_card": 0.15,
+  "w_type": 0.1,
+  "accept": 0.71,
+  "review": 0.65,
+  "min_child_distinct": 20,
+  "unique_key_ratio": 0.98,
+  "sample_distinct_cap": 20000,
+  "one_to_one_min_name": 0.5
+ },
+ "validation": {
+  "max_fanout": 1.05,
+  "max_orphan": 0.1
+ },
+ "grounding": {
+  "ignore_small_int_max": 10
+ },
+ "kpi": {
+  "max_kpis": 8,
+  "top_n": 8
+ },
+ "personas": {
+  "executive": {
+   "revenue": 3.0,
+   "growth": 2.0,
+   "volume": 1.0,
+   "segment": 1.0,
+   "quality": 0.5
+  },
+  "operations": {
+   "volume": 3.0,
+   "quality": 2.0,
+   "segment": 1.5,
+   "revenue": 1.0,
+   "growth": 1.0
+  },
+  "finance": {
+   "revenue": 3.0,
+   "growth": 2.0,
+   "quality": 1.5,
+   "segment": 1.0,
+   "volume": 0.5
+  },
+  "analyst": {
+   "quality": 3.0,
+   "segment": 2.0,
+   "growth": 1.5,
+   "revenue": 1.0,
+   "volume": 1.0
+  }
+ }
+}
