@@ -1,0 +1,6 @@
+{
+  "name": "dataforge-atlas",
+  "private": true,
+  "description": "Root manifest for Vercel: the functions in api/ are plain CommonJS Node and need no dependencies. The app itself lives in frontend/.",
+  "engines": { "node": ">=20" }
+}
