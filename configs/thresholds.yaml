@@ -1,0 +1,28 @@
+# Tunable values. Each entry names the experiment that justified it or is marked "prior".
+# Experiments live in eval/ and write their outputs to eval/results/.
+scoring:
+  w_name: 0.25          # prior; compared with learned logistic weights in eval/results/baselines.json
+  w_overlap: 0.50       # prior; same comparison
+  w_card: 0.15          # prior
+  w_type: 0.10          # prior
+  accept: 0.71          # max mean F1 on train seeds 0-19 (eval/results/threshold_selection.json)
+  review: 0.65          # 5th percentile of gold-link scores on train seeds, rounded down to 0.05
+  min_child_distinct: 20   # evidence factor; ablation "no_evidence_factor" in eval/results/ablations.json
+  unique_key_ratio: 0.98   # a parent key must be at least this unique after normalisation
+  one_to_one_min_name: 0.5   # a unique-to-unique pair needs name evidence >= this to be auto-accepted (ablation "no_one_to_one_rule")
+  sample_distinct_cap: 20000  # above this, child values are hash-sampled (crc32) before the containment test
+validation:
+  max_fanout: 1.05      # rows after join / rows before; fan-out above this is never auto-joined
+  max_orphan: 0.10      # share of child keys with no parent; above this a link needs human confirmation
+grounding:
+  ignore_small_int_max: 10   # integers up to this value are treated as counting words ("top 3")
+kpi:
+  max_kpis: 8
+  top_n: 8
+privacy:
+  mask_pii: true
+personas:               # prior weights over KPI tags; no experiment yet
+  executive: {revenue: 3.0, growth: 2.0, volume: 1.0, segment: 1.0, quality: 0.5}
+  operations: {volume: 3.0, quality: 2.0, segment: 1.5, revenue: 1.0, growth: 1.0}
+  finance: {revenue: 3.0, growth: 2.0, quality: 1.5, segment: 1.0, volume: 0.5}
+  analyst: {quality: 3.0, segment: 2.0, growth: 1.5, revenue: 1.0, volume: 1.0}
