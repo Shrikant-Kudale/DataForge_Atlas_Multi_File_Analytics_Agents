@@ -1,0 +1,46 @@
+{
+ "links": [
+  [
+   "orders",
+   "customer_id",
+   "customers",
+   "customer_id"
+  ],
+  [
+   "orders_items",
+   "sku",
+   "products",
+   "sku"
+  ],
+  [
+   "shipments",
+   "order_id",
+   "orders",
+   "order_id"
+  ],
+  [
+   "support_notes_ord",
+   "entity",
+   "orders",
+   "order_id"
+  ],
+  [
+   "support_notes_sku",
+   "entity",
+   "products",
+   "sku"
+  ]
+ ],
+ "meta": {
+  "seed": 7,
+  "style": "explicit",
+  "n_orders": 1200,
+  "n_customers": 152,
+  "n_products": 98,
+  "with_notes": true,
+  "orphan_rate": 0.01,
+  "noise_p": 0.0,
+  "id_kind": "prefixed",
+  "synthetic": true
+ }
+}
