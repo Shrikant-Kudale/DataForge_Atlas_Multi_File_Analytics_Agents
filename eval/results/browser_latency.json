@@ -1,0 +1,165 @@
+{
+ "hardware": {
+  "node": "v22.23.5",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cpu_count": 1
+ },
+ "note": "Browser engine run under Node on one thread, no AI helper. A real browser Web Worker is typically similar.",
+ "sizes": [
+  {
+   "label": "sample (5 files, mixed formats)",
+   "rows_total": 6361,
+   "repeats": 7,
+   "stages": {
+    "ingest": {
+     "p50_ms": 43.41,
+     "p95_ms": 88.31399999999996
+    },
+    "relationships": {
+     "p50_ms": 8.58,
+     "p95_ms": 14.128
+    },
+    "requirements": {
+     "p50_ms": 0.38,
+     "p95_ms": 1.6129999999999987
+    },
+    "kpi": {
+     "p50_ms": 9.2,
+     "p95_ms": 26.920999999999992
+    },
+    "insight": {
+     "p50_ms": 0.52,
+     "p95_ms": 0.6809999999999998
+    },
+    "total": {
+     "p50_ms": 74.23,
+     "p95_ms": 161.05999999999997
+    }
+   }
+  },
+  {
+   "label": "10,000-row CSV",
+   "rows_total": 10000,
+   "repeats": 5,
+   "stages": {
+    "ingest": {
+     "p50_ms": 28.58,
+     "p95_ms": 31.342
+    },
+    "relationships": {
+     "p50_ms": 3.25,
+     "p95_ms": 3.338
+    },
+    "requirements": {
+     "p50_ms": 0.12,
+     "p95_ms": 0.138
+    },
+    "kpi": {
+     "p50_ms": 10.67,
+     "p95_ms": 14.193999999999999
+    },
+    "insight": {
+     "p50_ms": 0.47,
+     "p95_ms": 0.534
+    },
+    "total": {
+     "p50_ms": 56.35,
+     "p95_ms": 64.99
+    }
+   }
+  },
+  {
+   "label": "50,000-row CSV",
+   "rows_total": 50000,
+   "repeats": 5,
+   "stages": {
+    "ingest": {
+     "p50_ms": 170.9,
+     "p95_ms": 225.70999999999998
+    },
+    "relationships": {
+     "p50_ms": 21.26,
+     "p95_ms": 22.958
+    },
+    "requirements": {
+     "p50_ms": 0.14,
+     "p95_ms": 0.208
+    },
+    "kpi": {
+     "p50_ms": 57.25,
+     "p95_ms": 76.55000000000001
+    },
+    "insight": {
+     "p50_ms": 0.46,
+     "p95_ms": 0.57
+    },
+    "total": {
+     "p50_ms": 271.11,
+     "p95_ms": 346.01
+    }
+   }
+  },
+  {
+   "label": "150,000-row CSV",
+   "rows_total": 150000,
+   "repeats": 3,
+   "stages": {
+    "ingest": {
+     "p50_ms": 608.95,
+     "p95_ms": 680.77
+    },
+    "relationships": {
+     "p50_ms": 114.21,
+     "p95_ms": 168.579
+    },
+    "requirements": {
+     "p50_ms": 0.19,
+     "p95_ms": 0.208
+    },
+    "kpi": {
+     "p50_ms": 196.6,
+     "p95_ms": 260.32
+    },
+    "insight": {
+     "p50_ms": 0.62,
+     "p95_ms": 0.647
+    },
+    "total": {
+     "p50_ms": 983.76,
+     "p95_ms": 1010.724
+    }
+   }
+  },
+  {
+   "label": "300,000-row CSV",
+   "rows_total": 300000,
+   "repeats": 3,
+   "stages": {
+    "ingest": {
+     "p50_ms": 1201.3,
+     "p95_ms": 1235.5359999999998
+    },
+    "relationships": {
+     "p50_ms": 210.92,
+     "p95_ms": 218.327
+    },
+    "requirements": {
+     "p50_ms": 0.19,
+     "p95_ms": 0.199
+    },
+    "kpi": {
+     "p50_ms": 475.72,
+     "p95_ms": 497.14
+    },
+    "insight": {
+     "p50_ms": 0.69,
+     "p95_ms": 0.717
+    },
+    "total": {
+     "p50_ms": 1915.07,
+     "p95_ms": 1921.685
+    }
+   }
+  }
+ ]
+}
